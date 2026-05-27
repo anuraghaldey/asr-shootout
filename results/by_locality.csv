@@ -1,0 +1,21 @@
+filename,locality,condition,deepgram-nova-3,sarvam-saarika:v2.5,whisper-large-v3,ai4bharat-indicwav2vec-hindi
+01_bellandur_streetvoice_hindi.wav,Bellandur,streetvoice,55.6,77.8,66.7,55.6
+02_marathahalli_streetvoice_hinglish.wav,Marathahalli,streetvoice,91.7,91.7,75.0,91.7
+03_btmlayout_streetvoice_hindi.wav,BTM Layout,streetvoice,100.0,60.0,60.0,60.0
+04_hesaraghatta_phone_hindi.wav,Hesaraghatta,phone,58.3,75.0,91.7,66.7
+05_indiranagar_streetvoice_hindi.wav,Indiranagar,streetvoice,81.8,81.8,81.8,81.8
+06_koramangala_streetvoice_hindi.wav,Koramangala,streetvoice,90.9,90.9,63.6,81.8
+07_KRPuram_normalroom_hindi.wav,KR Puram,normalroom,87.5,87.5,87.5,75.0
+08_majestic_streetvoice_hinglish.wav,Majestic,streetvoice,100.0,87.5,87.5,75.0
+09_marathahalli_wind_hindi.wav,Marathahalli,wind,91.7,91.7,83.3,83.3
+10_peenya_streetvoice_hinglish.wav,Peenya,streetvoice,80.0,80.0,80.0,80.0
+11_rajajinagar_wind_hindi.wav,Rajajinagar,wind,63.6,90.9,81.8,54.5
+12_sarjapur_backgroundtalks_hindi.wav,Sarjapur,backgroundtalks,100.0,87.5,87.5,75.0
+13_SilkBoard_room_slightwhispered_hindi.wav,Silk Board,room_slightwhispered,80.0,90.0,90.0,80.0
+14_hebbal_wind_hindi.wav,Hebbal,wind,0.0,66.7,83.3,83.3
+15_thanisandra_streetvoice_hinglish.wav,Thanisandra,streetvoice,81.8,81.8,72.7,81.8
+16_electronic_city_streetvoice_hindi.wav,Electronic City,streetvoice,73.3,60.0,62.1,50.0
+17_HSR_layout_streetvoice_hinglish.wav,HSR Layout,streetvoice,80.0,70.0,60.0,60.0
+18_whitefield_streetvoice_farfromspeaker_hinglish.wav,Whitefield,streetvoice_farfromspeaker,90.0,50.0,50.0,40.0
+19_whitefield_wind_hindi.wav,Whitefield,wind,0.0,0.0,40.0,30.0
+20_yeshwanthpur_streetvoice_hindi.wav,Yeshwanthpur,streetvoice,66.7,58.3,66.7,66.7

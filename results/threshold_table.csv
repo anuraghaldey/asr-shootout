@@ -1,0 +1,5 @@
+model,fuzzy>=60,fuzzy>=70,fuzzy>=75,fuzzy>=85,fuzzy>=95,exact
+deepgram-nova-3,80.0,70.0,65.0,40.0,15.0,25.0
+sarvam-saarika:v2.5,85.0,70.0,65.0,40.0,0.0,10.0
+whisper-large-v3,90.0,60.0,55.0,25.0,0.0,5.0
+ai4bharat-indicwav2vec-hindi,75.0,55.0,55.0,5.0,0.0,5.0

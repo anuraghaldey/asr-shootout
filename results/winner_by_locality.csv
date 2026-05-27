@@ -1,0 +1,21 @@
+filename,locality,deepgram-nova-3,sarvam-saarika:v2.5,whisper-large-v3,ai4bharat-indicwav2vec-hindi,best_score,winner,any_at_85
+01_bellandur_streetvoice_hindi.wav,Bellandur,55.55555555555556,77.77777777777779,66.66666666666667,55.55555555555556,77.77777777777779,sarvam-saarika:v2.5,False
+02_marathahalli_streetvoice_hinglish.wav,Marathahalli,91.66666666666666,91.66666666666666,75.0,91.66666666666666,91.66666666666666,deepgram-nova-3,True
+03_btmlayout_streetvoice_hindi.wav,BTM Layout,100.0,60.0,60.0,60.0,100.0,deepgram-nova-3,True
+04_hesaraghatta_phone_hindi.wav,Hesaraghatta,58.33333333333333,75.0,91.66666666666666,66.66666666666667,91.66666666666666,whisper-large-v3,True
+05_indiranagar_streetvoice_hindi.wav,Indiranagar,81.81818181818181,81.81818181818181,81.81818181818181,81.81818181818181,81.81818181818181,deepgram-nova-3,False
+06_koramangala_streetvoice_hindi.wav,Koramangala,90.9090909090909,90.9090909090909,63.63636363636363,81.81818181818181,90.9090909090909,deepgram-nova-3,True
+07_KRPuram_normalroom_hindi.wav,KR Puram,87.5,87.5,87.5,75.0,87.5,deepgram-nova-3,True
+08_majestic_streetvoice_hinglish.wav,Majestic,100.0,87.5,87.5,75.0,100.0,deepgram-nova-3,True
+09_marathahalli_wind_hindi.wav,Marathahalli,91.66666666666666,91.66666666666666,83.33333333333334,83.33333333333334,91.66666666666666,deepgram-nova-3,True
+10_peenya_streetvoice_hinglish.wav,Peenya,80.0,80.0,80.0,80.0,80.0,deepgram-nova-3,False
+11_rajajinagar_wind_hindi.wav,Rajajinagar,63.63636363636363,90.9090909090909,81.81818181818181,54.54545454545454,90.9090909090909,sarvam-saarika:v2.5,True
+12_sarjapur_backgroundtalks_hindi.wav,Sarjapur,100.0,87.5,87.5,75.0,100.0,deepgram-nova-3,True
+13_SilkBoard_room_slightwhispered_hindi.wav,Silk Board,80.0,90.0,90.0,80.0,90.0,sarvam-saarika:v2.5,True
+14_hebbal_wind_hindi.wav,Hebbal,0.0,66.66666666666667,83.33333333333334,83.33333333333334,83.33333333333334,whisper-large-v3,False
+15_thanisandra_streetvoice_hinglish.wav,Thanisandra,81.81818181818181,81.81818181818181,72.72727272727273,81.81818181818181,81.81818181818181,deepgram-nova-3,False
+16_electronic_city_streetvoice_hindi.wav,Electronic City,73.33333333333334,60.0,62.06896551724138,50.0,73.33333333333334,deepgram-nova-3,False
+17_HSR_layout_streetvoice_hinglish.wav,HSR Layout,80.0,70.0,60.0,60.0,80.0,deepgram-nova-3,False
+18_whitefield_streetvoice_farfromspeaker_hinglish.wav,Whitefield,90.0,50.0,50.0,40.0,90.0,deepgram-nova-3,True
+19_whitefield_wind_hindi.wav,Whitefield,0.0,0.0,40.0,30.000000000000004,40.0,whisper-large-v3,False
+20_yeshwanthpur_streetvoice_hindi.wav,Yeshwanthpur,66.66666666666667,58.33333333333333,66.66666666666667,66.66666666666667,66.66666666666667,deepgram-nova-3,False
